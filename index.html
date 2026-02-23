@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafios Lógica</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="box">
+        <h2>Desafio 1 - Validador de Senha</h2>
+        <input type="password" id="senha1" placeholder="Senha">
+        <input type="password" id="senha2" placeholder="Confirmar senha">
+        <button onclick="validarSenha()">Validar Senha</button>
+        <p id="mensagem1"></p>
+    </div>
+
+    <div class="box">
+        <h2>Desafio 2 - Promoção Especial</h2>
+        <input type="number" id="idadeDesconto" placeholder="Idade">
+        <label class="check">
+            <input type="checkbox" id="estudante"> É estudante?
+        </label>
+        <button onclick="verificarDesconto()">Verificar Desconto</button>
+        <p id="mensagem2"></p>
+    </div>
+
+    <div class="box">
+        <h2>Desafio 3 - Bouncer do Sistema</h2>
+        <input type="text" id="nome" placeholder="Nome">
+        <input type="number" id="idadeUsuario" placeholder="Idade">
+        <button onclick="verificarUsuario()">Verificar Usuário</button>
+        <p id="mensagem3"></p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
